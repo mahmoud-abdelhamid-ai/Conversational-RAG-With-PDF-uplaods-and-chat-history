@@ -26,7 +26,7 @@ An advanced conversational assistant built using **Streamlit** and **LangChain**
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/0Xuser100/Conversational-RAG-With-PDF-uplaods-and-chat-history.git
+git clone https://github.com/mahmoud-abdelhamid-ai/Conversational-RAG-With-PDF-uplaods-and-chat-history.git
 cd Conversational-RAG-With-PDF-uplaods-and-chat-history
 ```
 
@@ -129,7 +129,7 @@ This project is licensed under the **MIT License**.
 For questions, suggestions, or feedback:
 - **Name**: Mahmoud Abdelhamid
 - **Email**: [mahmoudabdulhamid22@gmail.com](mailto:mahmoudabdulhamid22@gmail.com)
-- **GitHub**: [https://github.com/0Xuser100](https://github.com/0Xuser100)
+- **GitHub**: [https://github.com/mahmoud-abdelhamid-ai](https://github.com/mahmoud-abdelhamid-ai)
 - **LinkedIn**: [https://www.linkedin.com/in/mahmoud-abdulhamid-052244230/](https://www.linkedin.com/in/mahmoud-abdulhamid-052244230/)
 
 ---
